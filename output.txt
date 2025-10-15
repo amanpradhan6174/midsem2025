@@ -1,0 +1,19 @@
+Problem 1: Area of Ellipse ≈ 6.296 (points used: 1000)
+
+Problem 2: Root x ≈ 4.965114231744276
+         Wein's constant b ≈ 0.0028990103307382923 m·K
+
+Problem 3: Inverse of the matrix (rounded to 3 decimals):
+  -0.708 2.531 2.431 0.967 -3.902
+  -0.193 0.310 0.279 0.058 -0.294
+  0.022 0.365 0.286 0.051 -0.290
+  0.273 -0.130 0.132 -0.141 0.449
+  0.782 -2.875 -2.679 -0.701 4.234
+
+Problem 4: Solution of Ax = b using Gauss-Seidel:
+1.500000
+-0.500000
+2.000000
+-2.500000
+1.000000
+-1.000000
